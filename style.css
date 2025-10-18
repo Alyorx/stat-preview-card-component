@@ -1,0 +1,167 @@
+
+
+*,
+*::after,
+*::before{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+
+:root{
+  --mainC: hsl(233, 47%, 7%);
+  --cardB: hsl(244, 37%, 16%);
+  --accentP: hsl(277, 64%, 61%);
+  --mainH: hsl(0, 0%, 100%);
+  --mainP: hsla(0, 0%, 100%, 0.75);
+  --statH: hsla(0, 0%, 100%, 0.6);
+}
+
+
+
+body{
+  font-family: "Inter", sans-serif;
+  background-color: var(--mainC);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.container{
+  max-width: 1100px;
+  width: 90%;
+}
+
+.wrapper{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--cardB);
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 1.2rem;
+}
+
+
+.container__info span{
+  color: var(--accentP);
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+
+.container__info h1{
+  color: var(--mainH);
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+
+.container__info p{
+  margin-block-start: 2.6rem;
+  margin-block-end: 6rem;
+  color: var(--mainP);
+  font-size: 1.5rem;
+  padding-inline-end: 2rem;
+  line-height: 1.8;
+}
+
+section{
+  padding: 10%;
+}
+
+.container__data{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-block-start: 10rem;
+  padding-inline-end: 7rem;
+}
+
+.container__data h2{
+  font-size: 2.5rem;
+  color: var(--mainH);
+}
+
+.container__data p{
+  color: var(--statH);
+  font-size: 1.5rem;
+  text-transform: capitalize;
+}
+
+
+
+.image__section img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+.image__section{
+  position: relative;
+}
+
+.image__section::after{
+  position: absolute;
+  content: " ";
+  width: 100%;
+  height: 100%;
+  opacity: 0.6;
+  background-color: var(--accentP);
+  mix-blend-mode: screen;
+  inset: 0;
+}
+
+
+
+@media only screen and (max-width:475px){
+  body{
+    text-align: center;
+  }
+
+  .wrapper{
+    grid-template-columns: 1fr;
+  }
+
+  .image__section{
+    order: -1;
+  }
+  
+  .container__data{
+    margin: 0;
+    padding: 0;
+    flex-direction: column;
+    margin-block-end: 3rem;
+  }
+
+  .container__data div{
+    margin-block-start: 2rem;
+  }
+
+  section{
+    padding: 8%;
+  }
+
+  .container__info p{
+    margin-block-end: 2rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.attribution { font-size: 11px; text-align: center; color: white; display: flex; }
+.attribution a { color: hsl(0, 46%, 46%);}
